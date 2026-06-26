@@ -1,0 +1,40 @@
+body {
+    font-family:sans-serif;
+    background-color: rgb(107, 132, 176);
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+.content {
+    background-color: rgb(71, 132, 84);
+    border-radius: 20px;
+    padding: 50px;
+}
+.name-form, .year-form {
+    margin-bottom: 20px;
+    color: white;
+}
+input {
+    font-size: larger;
+    padding: 3px;
+    margin-top: 10px;
+    border-radius: 13px;
+}
+button {
+    width: 130px;
+    height: 30px;
+    font-size: larger;
+    border-radius: 10px;
+}
+button:hover {
+    border-color: aqua;
+}
+.c-btn {
+    text-align: center;
+}
+h1 {
+    text-align: center;
+}
